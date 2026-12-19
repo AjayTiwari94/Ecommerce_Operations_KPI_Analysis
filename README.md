@@ -2,7 +2,7 @@
 
 **Business Analytics Case Study | Python · Pandas · SQL · Power BI · Excel**
 
-> 🚧 **Project Status: Under Development**
+> **Project Status: Under Development**
 >
 > Initial data preparation, exploratory analysis and KPI calculations have been completed using Python and Pandas. SQL validation, deeper operational analysis, Power BI dashboard development and business recommendations are currently planned as the next stages.
 >
