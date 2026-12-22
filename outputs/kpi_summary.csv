@@ -1,0 +1,11 @@
+kpi,value
+Total orders,1200.0
+Delivered orders,1146.0
+Cancelled orders,54.0
+Cancellation rate (%),4.5
+Late deliveries,690.0
+Late delivery rate among delivered (%),60.21
+Average order value,1428.99
+Support tickets,357.0
+Ticket resolution rate (%),93.84
+Average resolution hours (resolved),22.72

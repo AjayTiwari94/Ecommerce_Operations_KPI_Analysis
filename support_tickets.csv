@@ -1,0 +1,358 @@
+ticket_id,order_id,created_date,issue_type,resolution_hours,ticket_status
+T00001,O00002,2026-10-10,Late Delivery,25.0,Resolved
+T00002,O00004,2026-09-08,Late Delivery,28.0,Resolved
+T00003,O00011,2026-09-16,Product Query,2.0,Resolved
+T00004,O00012,2026-10-25,Late Delivery,17.0,Resolved
+T00005,O00014,2026-10-05,Payment,7.0,Resolved
+T00006,O00016,2026-10-08,Cancellation,32.0,Resolved
+T00007,O00018,2026-08-14,Product Query,14.0,Resolved
+T00008,O00022,2026-09-06,Late Delivery,30.0,Resolved
+T00009,O00031,2026-09-13,Late Delivery,14.0,Resolved
+T00010,O00032,2026-08-22,Late Delivery,7.0,Resolved
+T00011,O00033,2026-08-14,Late Delivery,17.0,Resolved
+T00012,O00034,2026-09-20,Payment,25.0,Resolved
+T00013,O00035,2026-10-16,Refund,24.0,Resolved
+T00014,O00041,2026-08-18,Refund,17.0,Resolved
+T00015,O00047,2026-09-10,Product Query,2.0,Resolved
+T00016,O00049,2026-09-29,Refund,9.0,Resolved
+T00017,O00050,2026-10-08,Late Delivery,24.0,Resolved
+T00018,O00051,2026-10-06,Late Delivery,,Open
+T00019,O00054,2026-09-11,Payment,5.0,Resolved
+T00020,O00055,2026-09-16,Cancellation,19.0,Resolved
+T00021,O00066,2026-09-02,Late Delivery,9.0,Resolved
+T00022,O00069,2026-08-10,Payment,4.0,Resolved
+T00023,O00072,2026-08-22,Late Delivery,10.0,Resolved
+T00024,O00073,2026-09-10,Product Query,7.0,Resolved
+T00025,O00074,2026-08-15,Payment,16.0,Resolved
+T00026,O00077,2026-09-03,Product Query,80.0,Resolved
+T00027,O00079,2026-09-23,Cancellation,4.0,Resolved
+T00028,O00080,2026-10-01,Cancellation,16.0,Resolved
+T00029,O00082,2026-09-09,Refund,22.0,Resolved
+T00030,O00085,2026-09-27,Late Delivery,28.0,Resolved
+T00031,O00090,2026-10-12,Late Delivery,10.0,Resolved
+T00032,O00091,2026-09-11,Refund,23.0,Resolved
+T00033,O00093,2026-10-13,Refund,28.0,Resolved
+T00034,O00100,2026-08-17,Late Delivery,8.0,Resolved
+T00035,O00101,2026-10-12,Refund,43.0,Resolved
+T00036,O00103,2026-10-13,Refund,11.0,Resolved
+T00037,O00109,2026-09-15,Late Delivery,29.0,Resolved
+T00038,O00112,2026-10-08,Refund,21.0,Resolved
+T00039,O00122,2026-09-29,Late Delivery,11.0,Resolved
+T00040,O00131,2026-09-19,Late Delivery,18.0,Resolved
+T00041,O00134,2026-09-20,Product Query,42.0,Resolved
+T00042,O00135,2026-10-08,Late Delivery,27.0,Resolved
+T00043,O00136,2026-08-31,Late Delivery,21.0,Resolved
+T00044,O00141,2026-10-26,Payment,49.0,Resolved
+T00045,O00142,2026-08-23,Late Delivery,17.0,Resolved
+T00046,O00146,2026-10-16,Late Delivery,64.0,Resolved
+T00047,O00147,2026-08-09,Late Delivery,23.0,Resolved
+T00048,O00148,2026-08-25,Cancellation,35.0,Resolved
+T00049,O00150,2026-08-10,Late Delivery,9.0,Resolved
+T00050,O00155,2026-09-11,Late Delivery,27.0,Resolved
+T00051,O00158,2026-09-22,Late Delivery,27.0,Resolved
+T00052,O00160,2026-10-10,Late Delivery,19.0,Resolved
+T00053,O00163,2026-09-06,Refund,31.0,Resolved
+T00054,O00164,2026-09-10,Late Delivery,45.0,Resolved
+T00055,O00166,2026-10-10,Refund,14.0,Resolved
+T00056,O00167,2026-09-01,Refund,22.0,Resolved
+T00057,O00168,2026-08-19,Late Delivery,55.0,Resolved
+T00058,O00169,2026-09-04,Late Delivery,24.0,Resolved
+T00059,O00171,2026-08-15,Late Delivery,23.0,Resolved
+T00060,O00175,2026-10-01,Payment,12.0,Resolved
+T00061,O00176,2026-09-10,Product Query,9.0,Resolved
+T00062,O00177,2026-10-06,Late Delivery,,Open
+T00063,O00178,2026-08-17,Late Delivery,35.0,Resolved
+T00064,O00187,2026-08-18,Refund,69.0,Resolved
+T00065,O00191,2026-09-29,Late Delivery,18.0,Resolved
+T00066,O00200,2026-10-24,Refund,36.0,Resolved
+T00067,O00201,2026-09-06,Late Delivery,26.0,Resolved
+T00068,O00204,2026-10-01,Late Delivery,10.0,Resolved
+T00069,O00206,2026-08-28,Late Delivery,18.0,Resolved
+T00070,O00207,2026-10-10,Late Delivery,49.0,Resolved
+T00071,O00213,2026-10-11,Cancellation,,Open
+T00072,O00215,2026-10-04,Late Delivery,18.0,Resolved
+T00073,O00217,2026-08-09,Late Delivery,28.0,Resolved
+T00074,O00221,2026-08-13,Product Query,33.0,Resolved
+T00075,O00222,2026-09-13,Refund,21.0,Resolved
+T00076,O00233,2026-08-04,Refund,47.0,Resolved
+T00077,O00234,2026-10-09,Cancellation,31.0,Resolved
+T00078,O00238,2026-09-12,Late Delivery,9.0,Resolved
+T00079,O00245,2026-09-28,Refund,20.0,Resolved
+T00080,O00252,2026-09-15,Refund,23.0,Resolved
+T00081,O00261,2026-10-11,Refund,68.0,Resolved
+T00082,O00263,2026-08-28,Refund,17.0,Resolved
+T00083,O00266,2026-09-22,Product Query,7.0,Resolved
+T00084,O00267,2026-09-09,Late Delivery,7.0,Resolved
+T00085,O00270,2026-09-25,Late Delivery,22.0,Resolved
+T00086,O00271,2026-08-27,Late Delivery,15.0,Resolved
+T00087,O00272,2026-08-06,Late Delivery,8.0,Resolved
+T00088,O00275,2026-09-11,Product Query,3.0,Resolved
+T00089,O00279,2026-08-08,Late Delivery,17.0,Resolved
+T00090,O00283,2026-09-29,Late Delivery,7.0,Resolved
+T00091,O00284,2026-09-14,Cancellation,12.0,Resolved
+T00092,O00290,2026-09-13,Payment,27.0,Resolved
+T00093,O00292,2026-08-29,Product Query,12.0,Resolved
+T00094,O00297,2026-10-13,Cancellation,63.0,Resolved
+T00095,O00307,2026-09-01,Cancellation,14.0,Resolved
+T00096,O00310,2026-08-14,Cancellation,10.0,Resolved
+T00097,O00316,2026-09-28,Refund,39.0,Resolved
+T00098,O00321,2026-09-02,Late Delivery,9.0,Resolved
+T00099,O00324,2026-10-20,Cancellation,10.0,Resolved
+T00100,O00327,2026-08-25,Cancellation,22.0,Resolved
+T00101,O00329,2026-08-16,Refund,11.0,Resolved
+T00102,O00331,2026-09-18,Product Query,16.0,Resolved
+T00103,O00334,2026-10-13,Late Delivery,45.0,Resolved
+T00104,O00335,2026-09-12,Payment,10.0,Resolved
+T00105,O00336,2026-10-13,Cancellation,20.0,Resolved
+T00106,O00337,2026-10-22,Refund,23.0,Resolved
+T00107,O00339,2026-08-20,Refund,36.0,Resolved
+T00108,O00344,2026-09-15,Payment,2.0,Resolved
+T00109,O00348,2026-10-23,Product Query,9.0,Resolved
+T00110,O00352,2026-08-09,Cancellation,13.0,Resolved
+T00111,O00360,2026-10-06,Cancellation,3.0,Resolved
+T00112,O00367,2026-09-12,Refund,29.0,Resolved
+T00113,O00376,2026-08-13,Cancellation,,Open
+T00114,O00377,2026-10-04,Product Query,11.0,Resolved
+T00115,O00380,2026-08-28,Late Delivery,11.0,Resolved
+T00116,O00387,2026-08-12,Late Delivery,60.0,Resolved
+T00117,O00388,2026-10-15,Late Delivery,21.0,Resolved
+T00118,O00389,2026-10-20,Cancellation,7.0,Resolved
+T00119,O00393,2026-09-05,Refund,27.0,Resolved
+T00120,O00398,2026-08-19,Product Query,23.0,Resolved
+T00121,O00408,2026-08-16,Late Delivery,,Open
+T00122,O00409,2026-10-22,Product Query,16.0,Resolved
+T00123,O00411,2026-08-17,Cancellation,11.0,Resolved
+T00124,O00413,2026-08-28,Payment,28.0,Resolved
+T00125,O00414,2026-08-17,Cancellation,25.0,Resolved
+T00126,O00415,2026-08-06,Refund,21.0,Resolved
+T00127,O00423,2026-10-10,Refund,8.0,Resolved
+T00128,O00425,2026-09-10,Cancellation,9.0,Resolved
+T00129,O00427,2026-10-18,Cancellation,10.0,Resolved
+T00130,O00429,2026-08-06,Late Delivery,30.0,Resolved
+T00131,O00432,2026-10-04,Late Delivery,19.0,Resolved
+T00132,O00436,2026-08-17,Late Delivery,22.0,Resolved
+T00133,O00437,2026-09-19,Late Delivery,14.0,Resolved
+T00134,O00446,2026-09-27,Cancellation,23.0,Resolved
+T00135,O00448,2026-10-25,Late Delivery,29.0,Resolved
+T00136,O00450,2026-08-27,Cancellation,14.0,Resolved
+T00137,O00453,2026-09-16,Product Query,20.0,Resolved
+T00138,O00454,2026-08-06,Refund,32.0,Resolved
+T00139,O00455,2026-09-24,Late Delivery,,Open
+T00140,O00456,2026-09-22,Late Delivery,42.0,Resolved
+T00141,O00459,2026-10-13,Payment,14.0,Resolved
+T00142,O00462,2026-08-14,Late Delivery,22.0,Resolved
+T00143,O00463,2026-10-08,Cancellation,12.0,Resolved
+T00144,O00483,2026-08-28,Product Query,36.0,Resolved
+T00145,O00485,2026-09-12,Late Delivery,19.0,Resolved
+T00146,O00501,2026-08-15,Late Delivery,35.0,Resolved
+T00147,O00503,2026-10-22,Late Delivery,,Open
+T00148,O00505,2026-08-26,Late Delivery,25.0,Resolved
+T00149,O00511,2026-10-28,Refund,,Open
+T00150,O00516,2026-08-13,Late Delivery,13.0,Resolved
+T00151,O00520,2026-09-21,Cancellation,15.0,Resolved
+T00152,O00523,2026-08-22,Late Delivery,,Open
+T00153,O00524,2026-10-12,Late Delivery,16.0,Resolved
+T00154,O00526,2026-09-01,Refund,10.0,Resolved
+T00155,O00530,2026-10-20,Refund,60.0,Resolved
+T00156,O00533,2026-08-17,Late Delivery,13.0,Resolved
+T00157,O00534,2026-08-30,Late Delivery,33.0,Resolved
+T00158,O00535,2026-09-21,Cancellation,10.0,Resolved
+T00159,O00537,2026-09-11,Late Delivery,18.0,Resolved
+T00160,O00540,2026-08-08,Payment,11.0,Resolved
+T00161,O00545,2026-10-14,Product Query,15.0,Resolved
+T00162,O00546,2026-08-07,Refund,18.0,Resolved
+T00163,O00550,2026-10-01,Cancellation,6.0,Resolved
+T00164,O00552,2026-09-08,Late Delivery,18.0,Resolved
+T00165,O00555,2026-10-24,Late Delivery,8.0,Resolved
+T00166,O00556,2026-09-16,Late Delivery,29.0,Resolved
+T00167,O00561,2026-09-20,Product Query,41.0,Resolved
+T00168,O00563,2026-09-14,Late Delivery,21.0,Resolved
+T00169,O00564,2026-08-18,Cancellation,17.0,Resolved
+T00170,O00570,2026-09-21,Cancellation,7.0,Resolved
+T00171,O00572,2026-09-08,Payment,24.0,Resolved
+T00172,O00573,2026-08-30,Cancellation,5.0,Resolved
+T00173,O00574,2026-08-07,Late Delivery,18.0,Resolved
+T00174,O00579,2026-10-21,Cancellation,12.0,Resolved
+T00175,O00581,2026-08-10,Product Query,25.0,Resolved
+T00176,O00582,2026-10-13,Cancellation,4.0,Resolved
+T00177,O00587,2026-09-29,Product Query,,Open
+T00178,O00592,2026-10-19,Cancellation,13.0,Resolved
+T00179,O00593,2026-08-26,Late Delivery,71.0,Resolved
+T00180,O00599,2026-09-27,Refund,16.0,Resolved
+T00181,O00602,2026-10-07,Refund,43.0,Resolved
+T00182,O00603,2026-10-08,Late Delivery,30.0,Resolved
+T00183,O00606,2026-09-17,Cancellation,8.0,Resolved
+T00184,O00611,2026-10-14,Payment,33.0,Resolved
+T00185,O00615,2026-10-01,Cancellation,57.0,Resolved
+T00186,O00617,2026-08-25,Late Delivery,11.0,Resolved
+T00187,O00619,2026-08-08,Cancellation,40.0,Resolved
+T00188,O00623,2026-08-16,Product Query,12.0,Resolved
+T00189,O00625,2026-09-22,Late Delivery,21.0,Resolved
+T00190,O00627,2026-09-04,Late Delivery,13.0,Resolved
+T00191,O00630,2026-09-06,Refund,15.0,Resolved
+T00192,O00632,2026-08-31,Late Delivery,43.0,Resolved
+T00193,O00637,2026-08-26,Refund,35.0,Resolved
+T00194,O00638,2026-08-31,Cancellation,34.0,Resolved
+T00195,O00641,2026-09-30,Late Delivery,18.0,Resolved
+T00196,O00647,2026-09-10,Late Delivery,44.0,Resolved
+T00197,O00650,2026-10-14,Late Delivery,10.0,Resolved
+T00198,O00652,2026-09-29,Late Delivery,30.0,Resolved
+T00199,O00654,2026-10-09,Cancellation,3.0,Resolved
+T00200,O00656,2026-09-16,Late Delivery,13.0,Resolved
+T00201,O00666,2026-10-04,Refund,27.0,Resolved
+T00202,O00667,2026-09-18,Late Delivery,10.0,Resolved
+T00203,O00668,2026-10-18,Cancellation,6.0,Resolved
+T00204,O00672,2026-09-27,Late Delivery,10.0,Resolved
+T00205,O00674,2026-08-11,Refund,22.0,Resolved
+T00206,O00675,2026-09-27,Refund,26.0,Resolved
+T00207,O00677,2026-09-22,Refund,83.0,Resolved
+T00208,O00678,2026-08-11,Refund,42.0,Resolved
+T00209,O00679,2026-09-18,Late Delivery,,Open
+T00210,O00681,2026-10-06,Cancellation,32.0,Resolved
+T00211,O00685,2026-08-21,Refund,13.0,Resolved
+T00212,O00687,2026-09-06,Payment,14.0,Resolved
+T00213,O00702,2026-09-24,Cancellation,,Open
+T00214,O00704,2026-08-20,Refund,14.0,Resolved
+T00215,O00705,2026-08-15,Late Delivery,34.0,Resolved
+T00216,O00707,2026-08-06,Late Delivery,20.0,Resolved
+T00217,O00709,2026-09-13,Late Delivery,20.0,Resolved
+T00218,O00714,2026-10-06,Late Delivery,24.0,Resolved
+T00219,O00717,2026-09-15,Late Delivery,31.0,Resolved
+T00220,O00719,2026-08-22,Cancellation,34.0,Resolved
+T00221,O00721,2026-08-14,Cancellation,2.0,Resolved
+T00222,O00723,2026-10-14,Payment,11.0,Resolved
+T00223,O00724,2026-08-15,Cancellation,5.0,Resolved
+T00224,O00727,2026-10-06,Payment,2.0,Resolved
+T00225,O00731,2026-10-07,Payment,2.0,Resolved
+T00226,O00734,2026-10-07,Late Delivery,24.0,Resolved
+T00227,O00737,2026-10-04,Late Delivery,23.0,Resolved
+T00228,O00739,2026-10-05,Late Delivery,22.0,Resolved
+T00229,O00745,2026-10-11,Late Delivery,48.0,Resolved
+T00230,O00748,2026-08-30,Late Delivery,34.0,Resolved
+T00231,O00751,2026-10-23,Late Delivery,24.0,Resolved
+T00232,O00752,2026-08-15,Cancellation,24.0,Resolved
+T00233,O00754,2026-10-21,Refund,16.0,Resolved
+T00234,O00755,2026-09-18,Refund,25.0,Resolved
+T00235,O00756,2026-09-08,Cancellation,2.0,Resolved
+T00236,O00766,2026-10-11,Payment,,Open
+T00237,O00770,2026-09-06,Payment,4.0,Resolved
+T00238,O00774,2026-10-05,Product Query,32.0,Resolved
+T00239,O00776,2026-10-23,Payment,15.0,Resolved
+T00240,O00783,2026-08-16,Refund,19.0,Resolved
+T00241,O00785,2026-09-14,Cancellation,30.0,Resolved
+T00242,O00792,2026-09-12,Product Query,49.0,Resolved
+T00243,O00800,2026-09-12,Payment,10.0,Resolved
+T00244,O00809,2026-09-06,Cancellation,19.0,Resolved
+T00245,O00810,2026-10-28,Refund,30.0,Resolved
+T00246,O00812,2026-10-16,Payment,19.0,Resolved
+T00247,O00813,2026-09-30,Product Query,63.0,Resolved
+T00248,O00816,2026-10-12,Refund,22.0,Resolved
+T00249,O00817,2026-08-08,Late Delivery,11.0,Resolved
+T00250,O00822,2026-09-28,Late Delivery,21.0,Resolved
+T00251,O00824,2026-09-27,Late Delivery,19.0,Resolved
+T00252,O00826,2026-08-10,Cancellation,21.0,Resolved
+T00253,O00827,2026-10-01,Product Query,8.0,Resolved
+T00254,O00828,2026-10-17,Late Delivery,26.0,Resolved
+T00255,O00831,2026-08-26,Late Delivery,12.0,Resolved
+T00256,O00839,2026-08-06,Payment,16.0,Resolved
+T00257,O00842,2026-09-30,Product Query,12.0,Resolved
+T00258,O00848,2026-08-10,Late Delivery,,Open
+T00259,O00856,2026-10-14,Late Delivery,14.0,Resolved
+T00260,O00871,2026-09-13,Product Query,11.0,Resolved
+T00261,O00881,2026-08-10,Cancellation,5.0,Resolved
+T00262,O00882,2026-10-16,Refund,53.0,Resolved
+T00263,O00883,2026-09-12,Product Query,47.0,Resolved
+T00264,O00884,2026-08-17,Late Delivery,29.0,Resolved
+T00265,O00886,2026-10-03,Late Delivery,20.0,Resolved
+T00266,O00889,2026-08-08,Cancellation,9.0,Resolved
+T00267,O00893,2026-09-16,Refund,41.0,Resolved
+T00268,O00895,2026-10-05,Cancellation,20.0,Resolved
+T00269,O00901,2026-08-03,Late Delivery,15.0,Resolved
+T00270,O00905,2026-09-11,Refund,15.0,Resolved
+T00271,O00906,2026-10-02,Cancellation,31.0,Resolved
+T00272,O00908,2026-08-20,Late Delivery,26.0,Resolved
+T00273,O00914,2026-10-26,Cancellation,20.0,Resolved
+T00274,O00916,2026-09-11,Cancellation,10.0,Resolved
+T00275,O00919,2026-08-28,Refund,23.0,Resolved
+T00276,O00926,2026-10-23,Cancellation,25.0,Resolved
+T00277,O00930,2026-09-22,Late Delivery,7.0,Resolved
+T00278,O00931,2026-09-20,Late Delivery,41.0,Resolved
+T00279,O00932,2026-10-03,Product Query,17.0,Resolved
+T00280,O00933,2026-08-27,Cancellation,11.0,Resolved
+T00281,O00934,2026-09-30,Refund,16.0,Resolved
+T00282,O00935,2026-09-11,Product Query,14.0,Resolved
+T00283,O00938,2026-08-17,Refund,27.0,Resolved
+T00284,O00940,2026-09-17,Late Delivery,11.0,Resolved
+T00285,O00945,2026-08-13,Late Delivery,16.0,Resolved
+T00286,O00949,2026-10-24,Payment,31.0,Resolved
+T00287,O00952,2026-08-29,Late Delivery,18.0,Resolved
+T00288,O00953,2026-09-27,Late Delivery,21.0,Resolved
+T00289,O00954,2026-09-08,Payment,26.0,Resolved
+T00290,O00955,2026-10-11,Product Query,19.0,Resolved
+T00291,O00956,2026-09-26,Late Delivery,13.0,Resolved
+T00292,O00957,2026-09-09,Payment,41.0,Resolved
+T00293,O00962,2026-09-06,Refund,,Open
+T00294,O00966,2026-09-25,Product Query,,Open
+T00295,O00976,2026-08-24,Cancellation,53.0,Resolved
+T00296,O00978,2026-09-21,Cancellation,2.0,Resolved
+T00297,O00982,2026-10-04,Refund,,Open
+T00298,O00983,2026-09-21,Product Query,10.0,Resolved
+T00299,O00984,2026-09-29,Product Query,37.0,Resolved
+T00300,O00989,2026-08-26,Cancellation,17.0,Resolved
+T00301,O00991,2026-09-04,Product Query,8.0,Resolved
+T00302,O00995,2026-09-17,Cancellation,3.0,Resolved
+T00303,O00996,2026-09-25,Refund,24.0,Resolved
+T00304,O01002,2026-10-04,Cancellation,4.0,Resolved
+T00305,O01004,2026-10-18,Late Delivery,66.0,Resolved
+T00306,O01009,2026-10-07,Refund,12.0,Resolved
+T00307,O01015,2026-09-18,Payment,,Open
+T00308,O01016,2026-10-13,Product Query,7.0,Resolved
+T00309,O01021,2026-08-11,Late Delivery,18.0,Resolved
+T00310,O01022,2026-08-09,Late Delivery,39.0,Resolved
+T00311,O01026,2026-08-09,Cancellation,17.0,Resolved
+T00312,O01028,2026-08-29,Refund,58.0,Resolved
+T00313,O01030,2026-09-01,Cancellation,15.0,Resolved
+T00314,O01032,2026-08-19,Cancellation,7.0,Resolved
+T00315,O01041,2026-10-02,Refund,28.0,Resolved
+T00316,O01049,2026-09-30,Late Delivery,28.0,Resolved
+T00317,O01050,2026-08-17,Product Query,20.0,Resolved
+T00318,O01057,2026-09-09,Late Delivery,29.0,Resolved
+T00319,O01060,2026-08-29,Late Delivery,20.0,Resolved
+T00320,O01061,2026-10-09,Payment,9.0,Resolved
+T00321,O01064,2026-10-05,Cancellation,,Open
+T00322,O01069,2026-09-03,Late Delivery,14.0,Resolved
+T00323,O01070,2026-08-03,Cancellation,20.0,Resolved
+T00324,O01071,2026-09-30,Payment,24.0,Resolved
+T00325,O01076,2026-08-18,Product Query,33.0,Resolved
+T00326,O01077,2026-10-03,Payment,16.0,Resolved
+T00327,O01078,2026-08-20,Late Delivery,18.0,Resolved
+T00328,O01079,2026-09-11,Late Delivery,16.0,Resolved
+T00329,O01082,2026-10-29,Late Delivery,,Open
+T00330,O01086,2026-10-14,Product Query,7.0,Resolved
+T00331,O01089,2026-09-28,Payment,44.0,Resolved
+T00332,O01093,2026-10-15,Late Delivery,37.0,Resolved
+T00333,O01099,2026-08-10,Cancellation,14.0,Resolved
+T00334,O01101,2026-09-15,Cancellation,44.0,Resolved
+T00335,O01106,2026-08-21,Product Query,45.0,Resolved
+T00336,O01107,2026-08-27,Cancellation,31.0,Resolved
+T00337,O01110,2026-08-07,Late Delivery,32.0,Resolved
+T00338,O01115,2026-08-19,Product Query,21.0,Resolved
+T00339,O01116,2026-09-14,Product Query,23.0,Resolved
+T00340,O01118,2026-09-23,Cancellation,25.0,Resolved
+T00341,O01119,2026-10-02,Product Query,31.0,Resolved
+T00342,O01123,2026-08-25,Late Delivery,25.0,Resolved
+T00343,O01134,2026-10-06,Late Delivery,14.0,Resolved
+T00344,O01137,2026-10-05,Refund,27.0,Resolved
+T00345,O01139,2026-10-07,Product Query,25.0,Resolved
+T00346,O01140,2026-09-17,Late Delivery,26.0,Resolved
+T00347,O01144,2026-10-14,Late Delivery,18.0,Resolved
+T00348,O01145,2026-09-01,Payment,,Open
+T00349,O01158,2026-10-16,Late Delivery,25.0,Resolved
+T00350,O01167,2026-08-05,Refund,,Open
+T00351,O01170,2026-10-22,Cancellation,55.0,Resolved
+T00352,O01171,2026-09-28,Late Delivery,82.0,Resolved
+T00353,O01173,2026-09-06,Cancellation,46.0,Resolved
+T00354,O01177,2026-09-01,Refund,29.0,Resolved
+T00355,O01186,2026-08-28,Cancellation,20.0,Resolved
+T00356,O01193,2026-08-21,Cancellation,28.0,Resolved
+T00357,O01195,2026-09-19,Refund,53.0,Resolved
