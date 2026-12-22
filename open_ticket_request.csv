@@ -1,0 +1,23 @@
+ticket_id,order_id,created_date,issue_type,resolution_hours,ticket_status
+T00018,O00051,06-10-2026,Late Delivery,,Open
+T00062,O00177,06-10-2026,Late Delivery,,Open
+T00071,O00213,11-10-2026,Cancellation,,Open
+T00113,O00376,13-08-2026,Cancellation,,Open
+T00121,O00408,16-08-2026,Late Delivery,,Open
+T00139,O00455,24-09-2026,Late Delivery,,Open
+T00147,O00503,22-10-2026,Late Delivery,,Open
+T00149,O00511,28-10-2026,Refund,,Open
+T00152,O00523,22-08-2026,Late Delivery,,Open
+T00177,O00587,29-09-2026,Product Query,,Open
+T00209,O00679,18-09-2026,Late Delivery,,Open
+T00213,O00702,24-09-2026,Cancellation,,Open
+T00236,O00766,11-10-2026,Payment,,Open
+T00258,O00848,10-08-2026,Late Delivery,,Open
+T00293,O00962,06-09-2026,Refund,,Open
+T00294,O00966,25-09-2026,Product Query,,Open
+T00297,O00982,04-10-2026,Refund,,Open
+T00307,O01015,18-09-2026,Payment,,Open
+T00321,O01064,05-10-2026,Cancellation,,Open
+T00329,O01082,29-10-2026,Late Delivery,,Open
+T00348,O01145,01-09-2026,Payment,,Open
+T00350,O01167,05-08-2026,Refund,,Open
